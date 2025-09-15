@@ -1,0 +1,11 @@
+{
+  "name": "flask_ds_test",
+  "private": true,
+  "scripts": {
+    "dev": "tailwindcss -i ./static/css/input.css -o ./static/css/tailwind.css --watch",
+    "build": "TAILWIND_MODE=build tailwindcss -i ./static/css/input.css -o ./static/css/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.10"
+  }
+}

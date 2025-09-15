@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en" class="h-full bg-slate-950">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ title or "Flask + Tailwind" }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/tailwind.css') }}">
+</head>
+<body class="h-full text-slate-100 antialiased">
+  <main class="min-h-screen grid place-items-center px-4">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="py-8 text-center text-slate-400">
+    <span>Made with Flask & Tailwind</span>
+  </footer>
+</body>
+</html>
